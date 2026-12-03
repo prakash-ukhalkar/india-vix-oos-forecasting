@@ -5,7 +5,14 @@ authors:
   - family-names: Ukhalkar
     given-names: Prakash
     affiliation: Pimpri Chinchwad College of Engineering
+    orcid: "https://orcid.org/0000-0002-0452-6574"
 version: 1.0.0
+doi: 10.5281/zenodo.24787857
+repository-code: "https://github.com/prakash-ukhalkar/india-vix-oos-forecasting"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24787856
+    description: Concept DOI (all versions)
 date-released: 2026-12-03
 license: MIT
 keywords: [India VIX, out-of-sample forecasting, pre-registration, return predictability, forecast evaluation]
