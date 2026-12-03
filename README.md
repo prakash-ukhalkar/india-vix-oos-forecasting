@@ -9,8 +9,8 @@ Code, locked protocol and results for a pre-registered, out-of-sample evaluation
 **Prakash Ukhalkar** · Educator · Mentor · Machine Learning, AI & Innovation  
 Assistant Professor (MCA), PCCoE, Pune
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prakash%20Ukhalkar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakash-ukhalkar) [![GitHub](https://img.shields.io/badge/GitHub-prakash--ukhalkar-181717?logo=github&logoColor=white)](https://github.com/prakash-ukhalkar) [![Website](https://img.shields.io/badge/Website-prakash--ukhalkar.github.io-0B2E59?logo=githubpages&logoColor=white)](https://prakash-ukhalkar.github.io)  
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/) [![Tests](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)](tests/) [![Pre-registered](https://img.shields.io/badge/protocol-pre--registered%20%26%20hash--locked-2E7D32)](docs/PREREGISTRATION.md) [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prakash%20Ukhalkar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakash-ukhalkar) [![GitHub](https://img.shields.io/badge/GitHub-prakash--ukhalkar-181717?logo=github&logoColor=white)](https://github.com/prakash-ukhalkar) [![Website](https://img.shields.io/badge/Website-prakash--ukhalkar.github.io-0B2E59?logo=githubpages&logoColor=white)](https://prakash-ukhalkar.github.io) [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--0452--6574-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0452-6574)  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24787856.svg)](https://doi.org/10.5281/zenodo.24787856) [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/) [![Tests](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)](tests/) [![Pre-registered](https://img.shields.io/badge/protocol-pre--registered%20%26%20hash--locked-2E7D32)](docs/PREREGISTRATION.md) [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 ---
 
@@ -105,7 +105,11 @@ This repository is **research software**. Nothing in it is investment advice, an
 
 ## Citation
 
-If you use this code, please cite it using [`CITATION.cff`](CITATION.cff) (GitHub shows a *Cite this repository* button). An archived, citable version with a DOI will be added after the first release.
+If you use this software, please cite the archived release:
+
+> Ukhalkar, P. (2026). *India VIX out-of-sample return forecasting* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24787857
+
+To cite all versions, use the concept DOI [10.5281/zenodo.24787856](https://doi.org/10.5281/zenodo.24787856). GitHub's *Cite this repository* button in the About sidebar provides the same information from [`CITATION.cff`](CITATION.cff).
 
 ## License
 
