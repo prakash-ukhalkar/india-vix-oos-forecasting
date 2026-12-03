@@ -1,0 +1,23 @@
+name,source,id,ok,first,last,n,has_ohlc,err
+india_vix,yfinance,^INDIAVIX,True,2008-03-03,2026-11-27,4590.0,True,
+nifty50,yfinance,^NSEI,True,2007-09-17,2026-11-27,4709.0,True,
+bank_nifty,yfinance,^NSEBANK,True,2007-09-17,2026-11-27,4724.0,True,
+nifty_it,yfinance,^CNXIT,True,2007-09-17,2026-11-27,4724.0,True,
+nifty_pharma,yfinance,^CNXPHARMA,True,2011-01-31,2026-11-27,3896.0,True,
+nifty_fmcg,yfinance,^CNXFMCG,True,2011-01-31,2026-11-27,3881.0,True,
+nifty_auto,yfinance,^CNXAUTO,True,2011-07-12,2026-11-27,3770.0,True,
+nifty_metal,yfinance,^CNXMETAL,True,2011-07-12,2026-11-27,3770.0,True,
+nifty_energy,yfinance,^CNXENERGY,True,2011-01-31,2026-11-27,3882.0,True,
+nifty_realty,yfinance,^CNXREALTY,True,2010-07-19,2026-11-27,4017.0,True,
+nifty_psu_bank,yfinance,^CNXPSUBANK,True,2011-01-31,2026-11-27,3882.0,True,
+nifty_midcap100,yfinance,^CRSMID,False,,,0.0,False,
+nifty_next50,yfinance,^NSMIDCP,True,2007-09-17,2026-11-27,4724.0,True,
+usdinr,yfinance,INR=X,True,2007-01-01,2026-11-29,5162.0,True,
+us_vix,yfinance,^VIX,True,2007-01-03,2026-11-27,5011.0,True,
+sp500,yfinance,^GSPC,True,2007-01-03,2026-11-27,5008.0,True,
+brent,yfinance,BZ=F,True,2007-07-30,2026-11-27,4813.0,True,
+gold,yfinance,GC=F,True,2007-01-02,2026-11-27,5009.0,True,
+fred_tbill_india,FRED,INTGSTINM193N,False,,,,,404 Client Error: Not Found for url: https://fred.stlouisfed.org/graph/fredgraph
+fred_interbank3m_india,FRED,IR3TIB01INM156N,False,,,,,404 Client Error: Not Found for url: https://fred.stlouisfed.org/graph/fredgraph
+fred_govbond10y_india,FRED,INDIRLTLT01STM,True,2011-12-01,2026-10-01,179.0,,
+fred_cpi_india,FRED,INDCPIALLMINMEI,True,1957-01-01,2025-03-01,819.0,,

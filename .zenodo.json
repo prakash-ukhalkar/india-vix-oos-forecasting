@@ -1,0 +1,21 @@
+{
+  "title": "India VIX out-of-sample return forecasting",
+  "upload_type": "software",
+  "description": "Pre-registered out-of-sample evaluation of whether the India VIX forecasts Indian equity index returns: code, locked protocol with SHA-256, deviation log, tests and confirmatory results.",
+  "creators": [
+    {
+      "name": "Ukhalkar, Prakash",
+      "affiliation": "Pimpri Chinchwad College of Engineering"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "India VIX",
+    "out-of-sample forecasting",
+    "pre-registration",
+    "return predictability",
+    "forecast evaluation",
+    "machine learning"
+  ]
+}

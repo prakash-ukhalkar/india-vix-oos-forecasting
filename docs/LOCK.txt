@@ -1,0 +1,6 @@
+PREREGISTRATION.md v1.0 locked
+SHA-256: 7ba38f7c763cc8d9550e2c64ccbf3891be3c5418704874a2ad1e920e551a9ae4
+locked at: 2026-11-29T21:11:46+05:30
+source files fixed at lock: src/vixfc/engine.py, src/vixfc/data.py
+engine.py sha256: ddc8d7fbd455307779c5a9f21b6156779da41277797ab465d2d08b45b259b97c
+data.py sha256: d362056175054ef808227921498be07ea5c3b32f4d8acde72aa3589282bffeb9

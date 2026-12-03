@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "India VIX out-of-sample return forecasting"
+authors:
+  - family-names: Ukhalkar
+    given-names: Prakash
+    affiliation: Pimpri Chinchwad College of Engineering
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+keywords: [India VIX, out-of-sample forecasting, pre-registration, return predictability, forecast evaluation]
