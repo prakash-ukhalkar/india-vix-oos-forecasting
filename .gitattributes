@@ -1,0 +1,3 @@
+# Store every file byte-for-byte (no line-ending conversion) so the SHA-256 hashes recorded in
+# docs/LOCK.txt, docs/DEVIATIONS.md and results/data_hashes.json verify on every platform.
+* -text
